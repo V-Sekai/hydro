@@ -156,7 +156,7 @@ void HydroRigidBody::_body_state_changed(PhysicsDirectBodyState3D *p_state) {
 	for (int i = 0; i < m_propulsion.size(); i++) {
 		WatercraftPropulsion *prop = m_propulsion[i];
 		if (prop->m_direction.length_squared() > 0 &&
-				Math::absf(prop->m_value) > CMP_EPSILON) {
+				Math::abs(prop->m_value) > CMP_EPSILON) {
 			Vector3 start = global_transform.xform(prop->m_origin);
 			int prop_quadrant = ClippableMesh::get_quadrant(wave_center, start);
 			if (!wave_planes[prop_quadrant].is_point_over(start)) {

@@ -25,7 +25,7 @@
 #define HYDRO_GIZMO_PLUGINS_H
 
 #include "editor/editor_node.h"
-#include "editor/plugins/node_3d_editor_plugin.h"
+#include "editor/scene/3d/node_3d_editor_plugin.h"
 
 class WatercraftBallastNode3DGizmoPlugin : public EditorNode3DGizmoPlugin {
 	GDCLASS(WatercraftBallastNode3DGizmoPlugin, EditorNode3DGizmoPlugin)
