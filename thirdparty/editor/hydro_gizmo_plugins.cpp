@@ -22,7 +22,7 @@
 /*************************************************************************/
 
 #include "editor/editor_node.h"
-#include "editor/editor_settings.h"
+#include "editor/settings/editor_settings.h"
 
 #include "../src/watercraft_ballast.h"
 #include "../src/watercraft_propulsion.h"
